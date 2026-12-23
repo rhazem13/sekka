@@ -1,4 +1,4 @@
-# Sekka | سكة
+# Sikka | سكة
 
 A map of Cairo's rail and rapid bus network: the metro, the LRT, the monorail and the BRT. Pick two stations and it shows the route, the time, the changes and the ticket price.
 
