@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>سكة | خريطة مواصلات القاهرة</title>
+    <meta name="description" content="خريطة مترو القاهرة والقطار الخفيف والمونوريل والأتوبيس الترددي: المسار والوقت وسعر التذكرة." />
+    <link rel="canonical" href="https://rhazem13.github.io/sekka/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rhazem13.github.io/sekka/" />
+    <meta property="og:title" content="سكة | خريطة مواصلات القاهرة" />
+    <meta property="og:description" content="المترو والقطار الخفيف والمونوريل والأتوبيس الترددي: المسار والوقت وسعر التذكرة." />
+    <meta name="theme-color" content="#12305e" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <script>
+      // Before first paint: remembered or preferred language.
+      (() => {
+        const get = (k) => { try { return localStorage.getItem(k) } catch { return null } };
+        const h = document.documentElement;
+        const q = new URLSearchParams(location.search).get('lang');
+        const lang = q === 'ar' || q === 'en' ? q : get('sikka.lang') || (/^ar/.test(navigator.language) || !/^en/.test(navigator.language) ? 'ar' : 'en');
+        h.lang = lang; h.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

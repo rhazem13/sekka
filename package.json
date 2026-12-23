@@ -1,0 +1,23 @@
+{
+  "name": "cairo-transit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4831 --strictPort",
+    "test": "node --test tests/*.test.ts",
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4830 --strictPort"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@fontsource-variable/mada": "^5.3.1",
+    "@fontsource-variable/signika": "^5.3.1",
+    "@fontsource/qahiri": "^5.3.2"
+  }
+}
